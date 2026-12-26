@@ -33,5 +33,4 @@ def study_assistant(user_question, personality) :
     title = "AI Powered study assistant",
     description = "Get your queries resolved bya an AI powered study assistant with different personalities"
 )
-
-demo.launch(server_name = "0.0.0.0", server_port = int(os.environ.get("PORT", 7860))) 
+ demo.launch(server_name = "0.0.0.0", server_port = int(os.environ.get("PORT", 7860))) 
