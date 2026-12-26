@@ -25,12 +25,11 @@ def study_assistant(user_question, personality) :
       )
   )
   return response.text
-
-  demo = gr.Interface(
-    fn = study_assistant,
-    inputs = [gr.Textbox(lines = 4, placeholder = "Ask a question", label = "Question"),gr.Radio(choices=list(personalities.keys()), value = "Friendly", label = "personality")],
-    outputs = gr.Textbox(lines = 10, label = "Answer"),
-    title = "AI Powered study assistant",
-    description = "Get your queries resolved bya an AI powered study assistant with different personalities"
-)
+ demo = gr.Interface(
+  fn = study_assistant,
+  inputs = [gr.Textbox(lines = 4, placeholder = "Ask a question", label = "Question"),gr.Radio(choices=list(personalities.keys()), value = "Friendly", label = "personality")],
+  outputs = gr.Textbox(lines = 10, label = "Answer"),
+  title = "AI Powered study assistant",
+  description = "Get your queries resolved bya an AI powered study assistant with different personalities"
+ )
 demo.launch(server_name = "0.0.0.0", server_port = int(os.environ.get("PORT", 7860))) 
